@@ -1,0 +1,17 @@
+[시작]
+  │
+  ▼
+1. 비밀 열쇠(API Key) 가져오기 (.env 파일 읽기)
+  │
+  ▼
+2. AI 전문가 고용하기 (객체 생성)
+   ├─ llm : 텍스트 완성 전문가 (OpenAI)
+   └─ chat_model : 대화형 챗봇 전문가 (ChatOpenAI)
+  │
+  ▼
+3. AI에게 말 걸기 및 답변 출력 (invoke)
+   ├─ llm.invoke("hi!") ───> 텍스트 답변 출력
+   └─ chat_model.invoke("hi!") ───> 메시지 상자에서 텍스트만 빼서 출력 (.content)
+  │
+  ▼
+[종료]
